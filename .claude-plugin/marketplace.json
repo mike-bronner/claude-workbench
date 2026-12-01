@@ -14,7 +14,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/mike-bronner/workbench-core.git",
-        "sha": "f94e18b07f0e1f6fd733d6d3c4e65f7643a02ba2"
+        "sha": "99565fb64aa6ebec4ffaad44091940410b58963d"
       },
       "homepage": "https://github.com/mike-bronner/workbench-core"
     },
