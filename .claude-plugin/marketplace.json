@@ -58,7 +58,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/mike-bronner/workbench-freshbooks-timetracking.git",
-        "sha": "84186b41b9abf152ba01f246be5ea50dcbdd349c"
+        "sha": "ad49ae4bd91db00afd0e3723da5e74f337279581"
       },
       "homepage": "https://github.com/mike-bronner/workbench-freshbooks-timetracking"
     }
